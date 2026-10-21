@@ -559,7 +559,7 @@ export function Contact() {
                       Our Office Address
                     </h4>
                     <p className="text-xs sm:text-sm text-gray-500 mt-1 leading-relaxed max-w-md">
-                      <span className="font-semibold text-[#303360]">Office:</span> B-102, 1st Floor, Tower-B, Noida One, Sector 62, Noida - 201309
+                      <span className="font-semibold text-[#303360]">Office:</span> B-412, 4th Floor, Tower-B, Noida One, Sector 62, Noida - 201309
                     </p>
                    
                   </div>

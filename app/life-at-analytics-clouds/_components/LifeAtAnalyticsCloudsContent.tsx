@@ -96,33 +96,33 @@ export function LifeAtAnalyticsClouds() {
         "Track campaign performance, analyze metrics, optimize conversions, ROI, and revenue."
       ]
     },
-    {
-      id: 7,
-      title: "HR Executive",
-      department: "Human Resources",
-      location: "Noida (Work from Office)",
-      type: "Full-Time",
-      experience: "1-2 Years",
-      salary: "Not Disclosed",
-      about: "We are looking for a motivated and detail-oriented HR Executive to manage recruitment and day-to-day HR operations. The ideal candidate should have hands-on experience in end-to-end recruitment, employee onboarding, HR administration, and employee engagement while ensuring smooth HR processes across the organization.",
-      requirements: [
-        "Hands-on experience in end-to-end recruitment and HR operations.",
-        "Good understanding of onboarding, payroll coordination, and HR documentation.",
-        "Strong communication, interpersonal, and coordination skills.",
-        "Proficiency in MS Office, especially Excel and Word.",
-        "Good organizational and time management skills.",
-        "Ability to maintain confidentiality and handle employee information professionally."
-      ],
-      responsibilities: [
-        "Manage end-to-end recruitment for technical and non-technical roles across multiple channels.",
-        "Screen resumes, conduct HR interviews, coordinate schedules, and manage offer rollouts.",
-        "Handle employee onboarding, documentation, exit formalities, and issue HR letters.",
-        "Maintain employee records, HR databases, attendance, and leave records with accuracy.",
-        "Coordinate monthly payroll inputs and assist in maintaining statutory compliance (PF, ESIC).",
-        "Organize employee engagement activities, celebrations, and team-building initiatives.",
-        "Support day-to-day HR and administrative activities across departments."
-      ]
-    }
+    // {
+    //   id: 7,
+    //   title: "HR Executive",
+    //   department: "Human Resources",
+    //   location: "Noida (Work from Office)",
+    //   type: "Full-Time",
+    //   experience: "1-2 Years",
+    //   salary: "Not Disclosed",
+    //   about: "We are looking for a motivated and detail-oriented HR Executive to manage recruitment and day-to-day HR operations. The ideal candidate should have hands-on experience in end-to-end recruitment, employee onboarding, HR administration, and employee engagement while ensuring smooth HR processes across the organization.",
+    //   requirements: [
+    //     "Hands-on experience in end-to-end recruitment and HR operations.",
+    //     "Good understanding of onboarding, payroll coordination, and HR documentation.",
+    //     "Strong communication, interpersonal, and coordination skills.",
+    //     "Proficiency in MS Office, especially Excel and Word.",
+    //     "Good organizational and time management skills.",
+    //     "Ability to maintain confidentiality and handle employee information professionally."
+    //   ],
+    //   responsibilities: [
+    //     "Manage end-to-end recruitment for technical and non-technical roles across multiple channels.",
+    //     "Screen resumes, conduct HR interviews, coordinate schedules, and manage offer rollouts.",
+    //     "Handle employee onboarding, documentation, exit formalities, and issue HR letters.",
+    //     "Maintain employee records, HR databases, attendance, and leave records with accuracy.",
+    //     "Coordinate monthly payroll inputs and assist in maintaining statutory compliance (PF, ESIC).",
+    //     "Organize employee engagement activities, celebrations, and team-building initiatives.",
+    //     "Support day-to-day HR and administrative activities across departments."
+    //   ]
+    // }
   ];
 
   // Employee voices
