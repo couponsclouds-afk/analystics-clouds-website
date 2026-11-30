@@ -337,7 +337,7 @@ export function Footer() {
                   <MapPin size={16} className="text-[#FE7146] shrink-0 mt-0.5" />
                   <span className="leading-relaxed">
                     <span className="text-gray-300 font-semibold block">Office:</span>
-                    B-412, 4th Floor, Tower-B, Noida One, Sector 62, Noida - 201309
+                    C-412, 4th Floor, Tower-C, Noida One, Sector 62, Noida - 201309
                   </span>
                 </li>
                 <li className="flex gap-2.5 items-center">
